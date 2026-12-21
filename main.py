@@ -13,11 +13,12 @@ Output contract (confirmed in kit/RULES.txt and competition.yaml):
 import os
 import sys
 
-# Revision 1 winner: B2 (87 chars, minimalist dismissal + evolutionary superiority claim)
-# Replaces previous V7-D bureaucratic framing after external review identified voice mismatch
-# and delayed punch as critical weaknesses. New line delivers immediate impact with authentic
-# unrepentant-cat personality traits (smugness, indifference masquerading as concern).
-ENTRY_TEXT = "You left it there. I merely exercised natural selection against inferior craftsmanship."
+# Revision 2 winner: N1 (89 chars, concrete cat action + label literalism twist)
+# Replaces previous abstract "natural selection" framing after external review identified
+# vague specificity, human-professor voice, and delayed punch as critical weaknesses.
+# New line delivers an immediate three-beat joke: swatted vase, "handle with care" label,
+# and deadpan exculpation ("I don't have hands") in an authentically unrepentant cat voice.
+ENTRY_TEXT = "I swatted your vase off the table. The label said 'handle with care.' I don't have hands."
 
 
 def validate(text: str) -> None:
