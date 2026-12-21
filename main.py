@@ -13,9 +13,11 @@ Output contract (confirmed in kit/RULES.txt and competition.yaml):
 import os
 import sys
 
-# The winner from tournament/polish head-to-head: V7-D
-# (83 chars, bureaucratic understatement, zero proximity to banned-premise zone)
-ENTRY_TEXT = "Inspection report filed: vase non-conforming. Action taken: removal from inventory."
+# Revision 1 winner: B2 (87 chars, minimalist dismissal + evolutionary superiority claim)
+# Replaces previous V7-D bureaucratic framing after external review identified voice mismatch
+# and delayed punch as critical weaknesses. New line delivers immediate impact with authentic
+# unrepentant-cat personality traits (smugness, indifference masquerading as concern).
+ENTRY_TEXT = "You left it there. I merely exercised natural selection against inferior craftsmanship."
 
 
 def validate(text: str) -> None:
